@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Model total v1 priority fees for bandwidth-heavy transactions without instruction scanning.
+Record transaction resource numbers (payload bytes, accounts, compute units, priority fee) in a hashed JSON envelope with a fixed Solana v1 `transactionConfig` block and show how it sizes against the 4,096-byte limit. It calculates no fee.
 
 ## User flow
 

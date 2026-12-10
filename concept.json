@@ -2,7 +2,7 @@
   "slug": "priority-fee-modeler",
   "name": "Priority Fee Modeler",
   "kind": "tooling",
-  "description": "Model total v1 priority fees for bandwidth-heavy transactions without instruction scanning.",
+  "description": "Static browser tool that records transaction numbers (payloadBytes, accounts, computeUnits, priorityFeeLamports) in a SHA-256 hashed JSON envelope with a fixed Solana v1 transactionConfig block and a 4,096-byte meter. It models and calculates no fee.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
